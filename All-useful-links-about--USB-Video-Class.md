@@ -13,3 +13,5 @@ This requires the introduction of the blogger's own libuvccamera library. You ca
 
 Finally, this paper refers to the open source project of blogger jiangdongguo and is completed under the guidance of blogger's anonymous FTER article. ( https://blog.csdn.net/andrexpert/article/details/78324181)
 
+Documents: 
+https://www.usb.org/sites/default/files/USB_Video_Class_1_5.zip
