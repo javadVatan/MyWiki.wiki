@@ -21,6 +21,8 @@ free -h
 df -h
 docker stats
 
+start all countainer : `sudo docker start $(docker ps -a -q)`
+
 
  du -sh /var/lib/pgsql/11/data/
 
@@ -30,6 +32,7 @@ docker stats
 `systemctl list-units|grep postgresql`
 `service postgresql-10.service restart`
 `systemctl status postgresql-10.service`
+`sudo su - postgres`. `psql`
 
 https://dba.stackexchange.com/questions/196931/how-to-restart-postgresql-server-under-centos-7
 
