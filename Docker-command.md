@@ -22,13 +22,14 @@ df -h
 docker stats
 
 
-systemctl list-units|grep postgresql
-
  du -sh /var/lib/pgsql/11/data/
 
 /var/lib/postgresql/10.14/main/archive
 
-systemctl status postgresql-10.service
+
+`systemctl list-units|grep postgresql`
+`service postgresql-10.service restart`
+`systemctl status postgresql-10.service`
 
 https://dba.stackexchange.com/questions/196931/how-to-restart-postgresql-server-under-centos-7
 
