@@ -38,4 +38,10 @@ https://dba.stackexchange.com/questions/196931/how-to-restart-postgresql-server-
 
 https://severalnines.com/database-blog/my-postgresql-database-out-disk-space
 
-showErorrs: journalctl -xe
+showErorrs: `journalctl -xe`
+
+ `ls -lh`
+
+
+https://www.claudiokuenzler.com/blog/740/automatically-cleaning-up-archived-wal-files-on-postgresql
+`/var/lib/postgresql/10.14/main/archive`
