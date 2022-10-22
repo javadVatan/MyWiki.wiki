@@ -2,7 +2,7 @@ Start or Run docxker compose: `Docker-compose start/stop`
 
 Docker countainers : `docker ps -a` 
 
-Docker status : 'docker stats'
+Docker status : `docker stats`
 
 Chack existed countainers : `docker ps --filter "status=exited"`
 
